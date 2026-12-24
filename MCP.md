@@ -155,7 +155,7 @@ narrower options don't make it smaller. A failure is a tool error that says what
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/ladesaeulenregister-cli/blob/main/LICENSING.md)).
 Data: the Bundesnetzagentur's, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
 use, also commercial, with the source named
